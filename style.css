@@ -1,14 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+*{
+     font-family:Cairo, sans-serif;
+}
 body{
-    background-color:rgb(227, 227, 252);
+    background-color:rgb(240, 240, 252);
     color:rgb(26, 57, 78);
-    font-family:Arial, sans-serif;
+   
     margin:0px;
     padding:20px;
 }
 #profile-card{
     background-color:rgb(255, 255, 255);
     border:1px solid;
-    max-width: 360px;
+    max-width: 350px;
     margin: 40px  auto;
     padding: 24px;
     border-radius:16px;
@@ -29,6 +33,7 @@ body{
     padding:6px 12px;
     border-radius:20px;
     font-size:14px;
+    font-weight:bold;
     cursor: pointer;
 }
 h1{
@@ -49,4 +54,30 @@ p {
     font-size:16px;
     font-weight:bold;
     cursor:pointer;
+}
+.busy{
+    color: #991b1b;
+}
+#status-badge.busy{
+    background-color: #fee2e2;
+    color:#991b1b;
+}
+body.dark{
+    background-color: #0f172a;
+    color:#f8fafc;
+}
+body.dark #profile-card {
+    background-color:#1e293b;
+    border-color:#334155;
+}
+body.dark p{
+    color:#cbd5e1;
+}
+body.dark #theme-btn{
+    background-color: #334155;
+    color:#f8fafc;
+    border-color:#475569;
+}
+body.dark .busy{
+    color:#fca5a5;
 }
